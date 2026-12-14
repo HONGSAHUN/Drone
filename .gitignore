@@ -4,3 +4,11 @@
 .DS_Store
 slprj/
 *.slxc
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+bblog_out/
+altsim_out/

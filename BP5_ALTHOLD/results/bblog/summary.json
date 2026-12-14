@@ -1,0 +1,1401 @@
+{
+ "LOG00090": {
+  "file_index": 0,
+  "firmware": "Betaflight 2025.12.2 (norevision) STM32H743",
+  "board": "MICO MICOAIR743V2",
+  "settings": {
+   "ap_hover_throttle": 1550,
+   "ap_throttle_min": 1100,
+   "ap_throttle_max": 1700,
+   "ap_altitude_p": 15,
+   "ap_altitude_i": 15,
+   "ap_altitude_d": 15,
+   "ap_altitude_f": 15,
+   "alt_hold_deadband": 20,
+   "alt_hold_climb_rate": 50,
+   "altitude_source": 0,
+   "altitude_lpf": 300,
+   "altitude_d_lpf": 100,
+   "altitude_prefer_baro": 100,
+   "baro_hardware": 0,
+   "thr_hover": 50,
+   "debug_mode": 16,
+   "looptime": 312,
+   "motor_kv": 2300,
+   "motor_poles": 14,
+   "vbatref": 1653,
+   "currentSensor": "0,402",
+   "acc_lpf_hz": 2500,
+   "anti_gravity_gain": 80,
+   "throttle_boost": 5,
+   "tpa_rate": 65,
+   "tpa_breakpoint": 1350,
+   "motor_idle": 550,
+   "dshot_bidir": 1,
+   "simplified_master_multiplier": 90,
+   "dyn_notch_min_hz": 100,
+   "dyn_notch_max_hz": 600,
+   "dyn_notch_count": 1,
+   "rpm_filter_harmonics": 3,
+   "gyro_lpf1_static_hz": 300,
+   "dterm_lpf1_static_hz": 75,
+   "blackbox_high_resolution": 0,
+   "rollPID": "40,72,27",
+   "pitchPID": "42,75,30",
+   "yawPID": "40,72,0",
+   "levelPID": "50,75,75"
+  },
+  "decode": {
+   "main_frames": 48096,
+   "dropped_frames": 272,
+   "corrupt_frames": 22,
+   "loss_pct": 0.5623552762156798,
+   "log_rate_hz": 1589.8251192369075,
+   "duration_s": 30.714917
+  },
+  "modes_present": [
+   "ANGLE",
+   "ARM"
+  ],
+  "events": [
+   {
+    "name": "SYNC_BEEP",
+    "t": -0.175974
+   },
+   {
+    "name": "FLIGHT_MODE",
+    "t": 30.686592,
+    "modes": [
+     "ANGLE"
+    ]
+   },
+   {
+    "name": "DISARM",
+    "t": 30.714917,
+    "reason": "SWITCH"
+   },
+   {
+    "name": "LOG_END",
+    "t": 30.714917
+   }
+  ],
+  "airborne_s": 26.8777989999996,
+  "thrust_calibration": {
+   "ok": true,
+   "c": 7.3374422515101085e-09,
+   "hover_rpm": 11674.214048359563,
+   "corr": 0.9719618255046589,
+   "inlier_s": 24.39199099999964,
+   "rpm2_spread": 0.07606645897062164,
+   "c_used": 7.3374422515101085e-09,
+   "c_source": "this log"
+  },
+  "airborne_method": "thrust",
+  "hover_s": 16.20555599999976,
+  "hover": {
+   "throttle_mean": 0.3868991560050494,
+   "throttle_std": 0.009867531862759434,
+   "motor_mean": 0.3868906512354706,
+   "rc_throttle_mean": 1387.233154789629,
+   "seconds": 16.20555599999976,
+   "mincheck_assumed": 1050,
+   "ap_hover_throttle_suggested": 1418,
+   "rpm_mean": 11694.50090935303,
+   "rpm_sq_mean": 136980849.33810505,
+   "vbat_mean": 16.002309424002483
+  },
+  "thrust_check": {
+   "kt_identified_g_per_rpm2": 1.6425653738256532e-06,
+   "kt_from_accel_g_per_rpm2": 1.6509245065897743e-06
+  },
+  "battery": {
+   "v_start": 16.52,
+   "v_end": 15.87,
+   "v_min": 14.88,
+   "cells": 4,
+   "v_min_per_cell": 3.72,
+   "i_max": 22.58,
+   "i_mean_air": 3.4254644169338415,
+   "mah_used": 27.811017772222193,
+   "power_air_w": 54.816468032575884,
+   "grams_per_watt_hover": 16.418423738376493
+  },
+  "cg": {
+   "thrust_share": [
+    0.24389352854920968,
+    0.25147525398704007,
+    0.24238948134210114,
+    0.2622417361216493
+   ],
+   "cg_frac_x": 0.027433980217378556,
+   "cg_frac_y": 0.009262434927500673,
+   "source": "rpm^2",
+   "cg_x_mm": 2.182359762747672,
+   "cg_y_mm": 0.7368221865976711,
+   "yaw_pair_ratio": 1.0248459314138718,
+   "roll_I_mean": 3.5130414531904983,
+   "pitch_I_mean": -9.189372768203695,
+   "yaw_I_mean": 6.286950784039745
+  },
+  "hold_manual": {
+   "seconds": 16.20555599999976,
+   "alt_std_m": 0.0974538764040792,
+   "alt_ptp_m": 0.45205951736949634,
+   "drift_m_per_s": 0.05336268002477358,
+   "vz_rms": 0.1274556606423728
+  },
+  "althold": [],
+  "baro": {
+   "update_hz": 14.097384668172797,
+   "noise_std_air_m": 0.5873939582136865,
+   "takeoff_dip_m": -3.3312432869661084,
+   "takeoff_dip_t": 2.577098
+  },
+  "noise": {
+   "roll": {
+    "raw_rms_dps": 21.843127758357216,
+    "filt_rms_dps": 6.658563637186192,
+    "raw_peak_hz": 198.72813990461344,
+    "hf_reduction_db": 23.330509527430358
+   },
+   "pitch": {
+    "raw_rms_dps": 49.02904397981731,
+    "filt_rms_dps": 14.609481405230376,
+    "raw_peak_hz": 197.17557631160864,
+    "hf_reduction_db": 31.278832645445394
+   },
+   "yaw": {
+    "raw_rms_dps": 42.81229346778532,
+    "filt_rms_dps": 27.010468348199833,
+    "raw_peak_hz": 195.62301271860386,
+    "hf_reduction_db": 25.83050939181206
+   },
+   "acc_vibration_rms_g": [
+    0.13287086857164737,
+    0.04434823265245587,
+    0.05716930299228032
+   ],
+   "motor_hz_mean": 194.90834848921713,
+   "peaks": [
+    {
+     "hz": 61.3262619236893,
+     "kind": "other",
+     "raw_rms_dps": 13.681371626685243,
+     "filtered_rms_dps": 13.040660884906263,
+     "attenuation_db": 0.4166007662483928
+    },
+    {
+     "hz": 122.6525238473786,
+     "kind": "other",
+     "raw_rms_dps": 1.921166369462427,
+     "filtered_rms_dps": 1.1626811404208217,
+     "attenuation_db": 4.362086953150052
+    },
+    {
+     "hz": 137.40187798092413,
+     "kind": "other",
+     "raw_rms_dps": 2.586492559481119,
+     "filtered_rms_dps": 0.7927666569244362,
+     "attenuation_db": 10.271317152119144
+    },
+    {
+     "hz": 197.17557631160864,
+     "kind": "motor 1x",
+     "raw_rms_dps": 52.843934702126816,
+     "filtered_rms_dps": 0.3200836609442464,
+     "attenuation_db": 44.354632832353936
+    },
+    {
+     "hz": 259.27812003180037,
+     "kind": "other",
+     "raw_rms_dps": 3.027674316028031,
+     "filtered_rms_dps": 1.2977858686971278,
+     "attenuation_db": 7.358122315895256
+    },
+    {
+     "hz": 395.1274344197197,
+     "kind": "motor 2x",
+     "raw_rms_dps": 5.386084766854572,
+     "filtered_rms_dps": 0.06416392922994348,
+     "attenuation_db": 38.479644659367345
+    }
+   ]
+  },
+  "tracking": {
+   "roll": {
+    "err_rms_dps": 8.707717438160598,
+    "sp_rms_dps": 6.530273621158569,
+    "I_mean": 3.4563665722777377
+   },
+   "pitch": {
+    "err_rms_dps": 16.99970815812224,
+    "sp_rms_dps": 20.748207150842155,
+    "I_mean": -10.12566988837144
+   },
+   "yaw": {
+    "err_rms_dps": 18.88146941938978,
+    "sp_rms_dps": 31.025232792931764,
+    "I_mean": 4.9464557347125035
+   }
+  },
+  "step_response": {
+   "roll": {
+    "n_windows": 24,
+    "peak": 1.53804968473357,
+    "t50_ms": 30.191999999999553,
+    "settle": 1.0629434361538794
+   },
+   "pitch": {
+    "n_windows": 14,
+    "peak": 1.3537668736233763,
+    "t50_ms": 30.820999999999543,
+    "settle": 0.8406464611685316
+   },
+   "yaw": {
+    "n_windows": 15,
+    "peak": 0.9492749890654092,
+    "t50_ms": 15.095999999999776,
+    "settle": 0.790725878776938
+   }
+  },
+  "debug_mode": "FFT_FREQ",
+  "motor_saturation_pct": 0.16849593971589713,
+  "motor_noise": {
+   "hf_std_pct": [
+    8.759501706620812,
+    7.8544064773213265,
+    7.786588378713327,
+    8.643236476913643
+   ],
+   "mean_pct": [
+    38.09679939646827,
+    38.6406699767544,
+    37.517930600920174,
+    40.64342964345754
+   ]
+  },
+  "checks": [
+   {
+    "check": "Frame loss",
+    "value": "0.56 % (22 corrupt)",
+    "ref": "< 0.1 %",
+    "status": "WARN"
+   },
+   {
+    "check": "ALTHOLD engaged",
+    "value": "no",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Airborne / steady hover",
+    "value": "26.9 s / 16.2 s",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Hover throttle (tilt-comp.)",
+    "value": "38.7 %  (rc 1387)",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "ap_hover_throttle",
+    "value": "1550 set / 1418 est.",
+    "ref": "|diff| < 30 (mincheck 1050 assumed)",
+    "status": "WARN"
+   },
+   {
+    "check": "Baro error at take-off",
+    "value": "-3.33 m",
+    "ref": "|e| < 0.5 m",
+    "status": "WARN"
+   },
+   {
+    "check": "Height std, manual hover",
+    "value": "0.10 m",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Peak not tracking rpm",
+    "value": "61 Hz, 13.0 deg/s after filters",
+    "ref": "< 2 deg/s",
+    "status": "WARN"
+   },
+   {
+    "check": "Motor output noise (> 20 Hz)",
+    "value": "8.8 %",
+    "ref": "< 5 %",
+    "status": "WARN"
+   },
+   {
+    "check": "Motor saturation",
+    "value": "0.2 % of flight",
+    "ref": "< 1 %",
+    "status": "OK"
+   },
+   {
+    "check": "CG offset from thrust split",
+    "value": "x +2.2 mm, y +0.7 mm",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Hover efficiency from logged current",
+    "value": "16.4 g/W",
+    "ref": "3 to 6 g/W (5\" tri-blade)",
+    "status": "WARN"
+   },
+   {
+    "check": "Min cell voltage",
+    "value": "3.72 V",
+    "ref": "> 3.5 V",
+    "status": "OK"
+   },
+   {
+    "check": "debug_mode",
+    "value": "FFT_FREQ",
+    "ref": "AUTOPILOT_ALTITUDE for ALTHOLD tests",
+    "status": "INFO"
+   }
+  ]
+ },
+ "LOG00091": {
+  "file_index": 0,
+  "firmware": "Betaflight 2025.12.2 (norevision) STM32H743",
+  "board": "MICO MICOAIR743V2",
+  "settings": {
+   "ap_hover_throttle": 1550,
+   "ap_throttle_min": 1100,
+   "ap_throttle_max": 1700,
+   "ap_altitude_p": 15,
+   "ap_altitude_i": 15,
+   "ap_altitude_d": 15,
+   "ap_altitude_f": 15,
+   "alt_hold_deadband": 20,
+   "alt_hold_climb_rate": 50,
+   "altitude_source": 0,
+   "altitude_lpf": 300,
+   "altitude_d_lpf": 100,
+   "altitude_prefer_baro": 100,
+   "baro_hardware": 0,
+   "thr_hover": 50,
+   "debug_mode": 16,
+   "looptime": 312,
+   "motor_kv": 2300,
+   "motor_poles": 14,
+   "vbatref": 1638,
+   "currentSensor": "0,402",
+   "acc_lpf_hz": 2500,
+   "anti_gravity_gain": 80,
+   "throttle_boost": 5,
+   "tpa_rate": 65,
+   "tpa_breakpoint": 1350,
+   "motor_idle": 550,
+   "dshot_bidir": 1,
+   "simplified_master_multiplier": 90,
+   "dyn_notch_min_hz": 100,
+   "dyn_notch_max_hz": 600,
+   "dyn_notch_count": 1,
+   "rpm_filter_harmonics": 3,
+   "gyro_lpf1_static_hz": 300,
+   "dterm_lpf1_static_hz": 75,
+   "blackbox_high_resolution": 0,
+   "rollPID": "40,72,27",
+   "pitchPID": "42,75,30",
+   "yawPID": "40,72,0",
+   "levelPID": "50,75,75"
+  },
+  "decode": {
+   "main_frames": 38902,
+   "dropped_frames": 0,
+   "corrupt_frames": 0,
+   "loss_pct": 0.0,
+   "log_rate_hz": 1589.8251192369075,
+   "duration_s": 24.486938
+  },
+  "modes_present": [
+   "ANGLE",
+   "ARM"
+  ],
+  "events": [
+   {
+    "name": "SYNC_BEEP",
+    "t": -0.177546
+   },
+   {
+    "name": "FLIGHT_MODE",
+    "t": 24.459243,
+    "modes": [
+     "ANGLE"
+    ]
+   },
+   {
+    "name": "DISARM",
+    "t": 24.486938,
+    "reason": "SWITCH"
+   },
+   {
+    "name": "LOG_END",
+    "t": 24.486938
+   }
+  ],
+  "airborne_s": 0.0,
+  "thrust_calibration": {
+   "ok": false,
+   "c": 1.1900554243125533e-08,
+   "hover_rpm": 9166.771501335399,
+   "corr": 0.009025700034322882,
+   "inlier_s": 4.004842999999941,
+   "rpm2_spread": 0.022682295045299623,
+   "c_used": 7.334822319346134e-09,
+   "c_source": "shared from other logs"
+  },
+  "airborne_method": "thrust",
+  "hover_s": 0.0,
+  "hover": {},
+  "thrust_check": {
+   "kt_from_accel_g_per_rpm2": 1.65033502185288e-06
+  },
+  "battery": {
+   "v_start": 16.36,
+   "v_end": 16.16,
+   "v_min": 15.3,
+   "cells": 4,
+   "v_min_per_cell": 3.825,
+   "i_max": 20.47,
+   "i_mean_air": 0.0,
+   "mah_used": 6.188467391666645
+  },
+  "cg": {},
+  "hold_manual": {},
+  "althold": [],
+  "baro": {
+   "update_hz": 10.617905758572183,
+   "noise_std_air_m": null,
+   "ground_spinup_min_m": -3.34,
+   "ground_spinup_shift_m": 0.32999999999999996
+  },
+  "noise": {
+   "roll": {
+    "raw_rms_dps": 8.568114237755161,
+    "filt_rms_dps": 6.607415567580245,
+    "raw_peak_hz": 175.43968600954156,
+    "hf_reduction_db": 12.707850479866318
+   },
+   "pitch": {
+    "raw_rms_dps": 13.172229799518108,
+    "filt_rms_dps": 8.597478918941789,
+    "raw_peak_hz": 180.09737678855592,
+    "hf_reduction_db": 18.3219924115156
+   },
+   "yaw": {
+    "raw_rms_dps": 16.12704569984946,
+    "filt_rms_dps": 1.9464035856067112,
+    "raw_peak_hz": 175.43968600954156,
+    "hf_reduction_db": 21.456789227622906
+   },
+   "acc_vibration_rms_g": [
+    0.03355380570575727,
+    0.03157638967325847,
+    0.03162212088155112
+   ],
+   "motor_hz_mean": 86.18385087313419,
+   "peaks": [
+    {
+     "hz": 34.93268084260783,
+     "kind": "other",
+     "raw_rms_dps": 3.3938212302542277,
+     "filtered_rms_dps": 3.3303282697508294,
+     "attenuation_db": 0.1640383632788096
+    },
+    {
+     "hz": 62.102543720191704,
+     "kind": "motor 1x",
+     "raw_rms_dps": 3.203947267046498,
+     "filtered_rms_dps": 3.0043064154671626,
+     "attenuation_db": 0.5588226867777508
+    },
+    {
+     "hz": 163.0191772655032,
+     "kind": "motor 2x",
+     "raw_rms_dps": 6.055994727408721,
+     "filtered_rms_dps": 0.537108685547326,
+     "attenuation_db": 21.042466259995635
+    },
+    {
+     "hz": 174.66340421303917,
+     "kind": "motor 2x",
+     "raw_rms_dps": 9.873173279892686,
+     "filtered_rms_dps": 0.31925442313959973,
+     "attenuation_db": 29.806396725002628
+    },
+    {
+     "hz": 207.2672396661398,
+     "kind": "motor 2x",
+     "raw_rms_dps": 7.067499347419478,
+     "filtered_rms_dps": 0.35700725398266603,
+     "attenuation_db": 25.931774729748653
+    },
+    {
+     "hz": 216.58262122416855,
+     "kind": "motor 2x",
+     "raw_rms_dps": 7.481255189415406,
+     "filtered_rms_dps": 0.3217882083716263,
+     "attenuation_db": 27.32808686525098
+    }
+   ]
+  },
+  "tracking": {},
+  "step_response": {},
+  "debug_mode": "FFT_FREQ",
+  "motor_saturation_pct": 0.0,
+  "motor_noise": {},
+  "checks": [
+   {
+    "check": "Frame loss",
+    "value": "0.00 % (0 corrupt)",
+    "ref": "< 0.1 %",
+    "status": "OK"
+   },
+   {
+    "check": "ALTHOLD engaged",
+    "value": "no",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Airborne / steady hover",
+    "value": "0.0 s / 0.0 s",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Baro shift, motors on ground",
+    "value": "+0.33 m",
+    "ref": "|e| < 0.3 m",
+    "status": "WARN"
+   },
+   {
+    "check": "Peak not tracking rpm",
+    "value": "35 Hz, 3.3 deg/s after filters",
+    "ref": "< 2 deg/s",
+    "status": "WARN"
+   },
+   {
+    "check": "Min cell voltage",
+    "value": "3.83 V",
+    "ref": "> 3.5 V",
+    "status": "OK"
+   },
+   {
+    "check": "debug_mode",
+    "value": "FFT_FREQ",
+    "ref": "AUTOPILOT_ALTITUDE for ALTHOLD tests",
+    "status": "INFO"
+   }
+  ]
+ },
+ "LOG00092": {
+  "file_index": 0,
+  "firmware": "Betaflight 2025.12.2 (norevision) STM32H743",
+  "board": "MICO MICOAIR743V2",
+  "settings": {
+   "ap_hover_throttle": 1550,
+   "ap_throttle_min": 1100,
+   "ap_throttle_max": 1700,
+   "ap_altitude_p": 15,
+   "ap_altitude_i": 15,
+   "ap_altitude_d": 15,
+   "ap_altitude_f": 15,
+   "alt_hold_deadband": 20,
+   "alt_hold_climb_rate": 50,
+   "altitude_source": 0,
+   "altitude_lpf": 300,
+   "altitude_d_lpf": 100,
+   "altitude_prefer_baro": 100,
+   "baro_hardware": 0,
+   "thr_hover": 50,
+   "debug_mode": 16,
+   "looptime": 312,
+   "motor_kv": 2300,
+   "motor_poles": 14,
+   "vbatref": 1635,
+   "currentSensor": "0,402",
+   "acc_lpf_hz": 2500,
+   "anti_gravity_gain": 80,
+   "throttle_boost": 5,
+   "tpa_rate": 65,
+   "tpa_breakpoint": 1350,
+   "motor_idle": 550,
+   "dshot_bidir": 1,
+   "simplified_master_multiplier": 90,
+   "dyn_notch_min_hz": 100,
+   "dyn_notch_max_hz": 600,
+   "dyn_notch_count": 1,
+   "rpm_filter_harmonics": 3,
+   "gyro_lpf1_static_hz": 300,
+   "dterm_lpf1_static_hz": 75,
+   "blackbox_high_resolution": 0,
+   "rollPID": "40,72,27",
+   "pitchPID": "42,75,30",
+   "yawPID": "40,72,0",
+   "levelPID": "50,75,75"
+  },
+  "decode": {
+   "main_frames": 39137,
+   "dropped_frames": 128,
+   "corrupt_frames": 11,
+   "loss_pct": 0.32599006749013115,
+   "log_rate_hz": 1589.8251192369075,
+   "duration_s": 24.841851
+  },
+  "modes_present": [
+   "ANGLE",
+   "ARM"
+  ],
+  "events": [
+   {
+    "name": "SYNC_BEEP",
+    "t": -0.221849
+   },
+   {
+    "name": "FLIGHT_MODE",
+    "t": 24.814155,
+    "modes": [
+     "ANGLE"
+    ]
+   },
+   {
+    "name": "DISARM",
+    "t": 24.841851,
+    "reason": "SWITCH"
+   },
+   {
+    "name": "LOG_END",
+    "t": 24.841851
+   }
+  ],
+  "airborne_s": 19.156194999999716,
+  "thrust_calibration": {
+   "ok": true,
+   "c": 7.332202387182159e-09,
+   "hover_rpm": 11678.384716980112,
+   "corr": 0.9768764141783319,
+   "inlier_s": 16.95092099999975,
+   "rpm2_spread": 0.10557522030362791,
+   "c_used": 7.332202387182159e-09,
+   "c_source": "this log"
+  },
+  "airborne_method": "thrust",
+  "hover_s": 2.8499989999999578,
+  "hover": {
+   "throttle_mean": 0.3901215696745338,
+   "throttle_std": 0.016410887649840406,
+   "motor_mean": 0.3901152203985204,
+   "rc_throttle_mean": 1393.303023615096,
+   "seconds": 2.8499989999999578,
+   "mincheck_assumed": 1050,
+   "ap_hover_throttle_suggested": 1421,
+   "rpm_mean": 11733.530914020872,
+   "rpm_sq_mean": 137892951.7068359,
+   "vbat_mean": 15.91096005296844
+  },
+  "thrust_check": {
+   "kt_identified_g_per_rpm2": 1.631700512716241e-06,
+   "kt_from_accel_g_per_rpm2": 1.6497455371159859e-06
+  },
+  "battery": {
+   "v_start": 16.35,
+   "v_end": 15.89,
+   "v_min": 15.73,
+   "cells": 4,
+   "v_min_per_cell": 3.9325,
+   "i_max": 9.32,
+   "i_mean_air": 3.237028402561156,
+   "mah_used": 18.071301140277754,
+   "power_air_w": 51.5459280906255,
+   "grams_per_watt_hover": 17.460157054843684
+  },
+  "cg": {
+   "thrust_share": [
+    0.24826127305440476,
+    0.24420984315191457,
+    0.2493085255154537,
+    0.25822035827822704
+   ],
+   "cg_frac_x": 0.004860402860283136,
+   "cg_frac_y": 0.015057767587361437,
+   "source": "rpm^2",
+   "cg_x_mm": 0.3866426799530284,
+   "cg_y_mm": 1.1978380766873553,
+   "yaw_pair_ratio": 1.0262670317627036,
+   "roll_I_mean": 4.885897152946369,
+   "pitch_I_mean": -3.496358419774884,
+   "yaw_I_mean": 5.939527698079894
+  },
+  "hold_manual": {},
+  "althold": [],
+  "baro": {
+   "update_hz": 11.794612245279147,
+   "noise_std_air_m": 0.745905545682509,
+   "takeoff_dip_m": -3.331635930404517,
+   "takeoff_dip_t": 5.305785
+  },
+  "noise": {
+   "roll": {
+    "raw_rms_dps": 26.483547799169102,
+    "filt_rms_dps": 22.3635415116345,
+    "raw_peak_hz": 198.72813990461344,
+    "hf_reduction_db": 22.531092465330246
+   },
+   "pitch": {
+    "raw_rms_dps": 51.956669057382605,
+    "filt_rms_dps": 12.958500776570325,
+    "raw_peak_hz": 198.72813990461344,
+    "hf_reduction_db": 31.077369933555012
+   },
+   "yaw": {
+    "raw_rms_dps": 31.53594288311566,
+    "filt_rms_dps": 6.1679200769236875,
+    "raw_peak_hz": 198.72813990461344,
+    "hf_reduction_db": 27.665502136441123
+   },
+   "acc_vibration_rms_g": [
+    0.04505623862365759,
+    0.041772822083608926,
+    0.05699796395825018
+   ],
+   "motor_hz_mean": 195.55884856701454,
+   "peaks": [
+    {
+     "hz": 63.655107313196496,
+     "kind": "other",
+     "raw_rms_dps": 3.7035156988673594,
+     "filtered_rms_dps": 3.604182850463888,
+     "attenuation_db": 0.23614748128394145
+    },
+    {
+     "hz": 200.28070349761825,
+     "kind": "motor 1x",
+     "raw_rms_dps": 37.116536134133966,
+     "filtered_rms_dps": 0.3890478126366588,
+     "attenuation_db": 39.59128922822391
+    },
+    {
+     "hz": 209.596085055647,
+     "kind": "other",
+     "raw_rms_dps": 21.229527341213046,
+     "filtered_rms_dps": 0.4480782717715241,
+     "attenuation_db": 33.511728808963234
+    },
+    {
+     "hz": 367.95757154213584,
+     "kind": "motor 2x",
+     "raw_rms_dps": 1.5098491624598305,
+     "filtered_rms_dps": 0.1070820145030256,
+     "attenuation_db": 22.984340591100146
+    },
+    {
+     "hz": 382.70692567568136,
+     "kind": "motor 2x",
+     "raw_rms_dps": 1.6341481190747218,
+     "filtered_rms_dps": 0.12384369118227385,
+     "attenuation_db": 22.408350613005823
+    },
+    {
+     "hz": 409.10050675676285,
+     "kind": "motor 2x",
+     "raw_rms_dps": 2.428988048309032,
+     "filtered_rms_dps": 0.10078853274376515,
+     "attenuation_db": 27.640285100020904
+    }
+   ]
+  },
+  "tracking": {
+   "roll": {
+    "err_rms_dps": 10.001546424509993,
+    "sp_rms_dps": 30.695880895061833,
+    "I_mean": 2.3893285174848136
+   },
+   "pitch": {
+    "err_rms_dps": 9.488554745279277,
+    "sp_rms_dps": 25.958819034528094,
+    "I_mean": -2.119520604170087
+   },
+   "yaw": {
+    "err_rms_dps": 2.487143101582444,
+    "sp_rms_dps": 14.499156730216237,
+    "I_mean": 6.918732556230504
+   }
+  },
+  "step_response": {
+   "roll": {
+    "n_windows": 73,
+    "peak": 1.2844731738618052,
+    "t50_ms": 31.449999999999534,
+    "settle": 1.0109040940060399
+   },
+   "pitch": {
+    "n_windows": 79,
+    "peak": 1.282780879782841,
+    "t50_ms": 32.078999999999525,
+    "settle": 0.9486088093253819
+   },
+   "yaw": {
+    "n_windows": 30,
+    "peak": 1.1287186803328713,
+    "t50_ms": 28.93399999999957,
+    "settle": 0.8524821234127431
+   }
+  },
+  "debug_mode": "FFT_FREQ",
+  "motor_saturation_pct": 0.0,
+  "motor_noise": {
+   "hf_std_pct": [
+    2.4850061741623115,
+    1.633107135506024,
+    1.6062785682623912,
+    2.4350838923469875
+   ],
+   "mean_pct": [
+    39.27117455318393,
+    38.54170183895203,
+    38.922561463824444,
+    40.5746589665989
+   ]
+  },
+  "checks": [
+   {
+    "check": "Frame loss",
+    "value": "0.33 % (11 corrupt)",
+    "ref": "< 0.1 %",
+    "status": "WARN"
+   },
+   {
+    "check": "ALTHOLD engaged",
+    "value": "no",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Airborne / steady hover",
+    "value": "19.2 s / 2.8 s",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Hover throttle (tilt-comp.)",
+    "value": "39.0 %  (rc 1393)",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "ap_hover_throttle",
+    "value": "1550 set / 1421 est.",
+    "ref": "|diff| < 30 (mincheck 1050 assumed)",
+    "status": "WARN"
+   },
+   {
+    "check": "Baro error at take-off",
+    "value": "-3.33 m",
+    "ref": "|e| < 0.5 m",
+    "status": "WARN"
+   },
+   {
+    "check": "Peak not tracking rpm",
+    "value": "64 Hz, 3.6 deg/s after filters",
+    "ref": "< 2 deg/s",
+    "status": "WARN"
+   },
+   {
+    "check": "Motor output noise (> 20 Hz)",
+    "value": "2.5 %",
+    "ref": "< 5 %",
+    "status": "OK"
+   },
+   {
+    "check": "Motor saturation",
+    "value": "0.0 % of flight",
+    "ref": "< 1 %",
+    "status": "OK"
+   },
+   {
+    "check": "CG offset from thrust split",
+    "value": "x +0.4 mm, y +1.2 mm",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Hover efficiency from logged current",
+    "value": "17.5 g/W",
+    "ref": "3 to 6 g/W (5\" tri-blade)",
+    "status": "WARN"
+   },
+   {
+    "check": "Min cell voltage",
+    "value": "3.93 V",
+    "ref": "> 3.5 V",
+    "status": "OK"
+   },
+   {
+    "check": "debug_mode",
+    "value": "FFT_FREQ",
+    "ref": "AUTOPILOT_ALTITUDE for ALTHOLD tests",
+    "status": "INFO"
+   }
+  ]
+ },
+ "LOG00093": {
+  "file_index": 0,
+  "firmware": "Betaflight 2025.12.2 (norevision) STM32H743",
+  "board": "MICO MICOAIR743V2",
+  "settings": {
+   "ap_hover_throttle": 1550,
+   "ap_throttle_min": 1100,
+   "ap_throttle_max": 1700,
+   "ap_altitude_p": 15,
+   "ap_altitude_i": 15,
+   "ap_altitude_d": 15,
+   "ap_altitude_f": 15,
+   "alt_hold_deadband": 20,
+   "alt_hold_climb_rate": 50,
+   "altitude_source": 0,
+   "altitude_lpf": 300,
+   "altitude_d_lpf": 100,
+   "altitude_prefer_baro": 100,
+   "baro_hardware": 0,
+   "thr_hover": 50,
+   "debug_mode": 16,
+   "looptime": 312,
+   "motor_kv": 2300,
+   "motor_poles": 14,
+   "vbatref": 1626,
+   "currentSensor": "0,402",
+   "acc_lpf_hz": 2500,
+   "anti_gravity_gain": 80,
+   "throttle_boost": 5,
+   "tpa_rate": 65,
+   "tpa_breakpoint": 1350,
+   "motor_idle": 550,
+   "dshot_bidir": 1,
+   "simplified_master_multiplier": 90,
+   "dyn_notch_min_hz": 100,
+   "dyn_notch_max_hz": 600,
+   "dyn_notch_count": 1,
+   "rpm_filter_harmonics": 3,
+   "gyro_lpf1_static_hz": 300,
+   "dterm_lpf1_static_hz": 75,
+   "blackbox_high_resolution": 0,
+   "rollPID": "40,72,27",
+   "pitchPID": "42,75,30",
+   "yawPID": "40,72,0",
+   "levelPID": "50,75,75"
+  },
+  "decode": {
+   "main_frames": 17452,
+   "dropped_frames": 84,
+   "corrupt_frames": 7,
+   "loss_pct": 0.479014598540146,
+   "log_rate_hz": 1589.8251192368725,
+   "duration_s": 11.125501
+  },
+  "modes_present": [
+   "ANGLE",
+   "ARM"
+  ],
+  "events": [
+   {
+    "name": "SYNC_BEEP",
+    "t": -0.182491
+   },
+   {
+    "name": "FLIGHT_MODE",
+    "t": 11.097807,
+    "modes": [
+     "ANGLE"
+    ]
+   },
+   {
+    "name": "DISARM",
+    "t": 11.125501,
+    "reason": "SWITCH"
+   },
+   {
+    "name": "LOG_END",
+    "t": 11.125501
+   }
+  ],
+  "airborne_s": 0.0,
+  "thrust_calibration": {
+   "ok": false,
+   "c": 1.1511862660761136e-08,
+   "hover_rpm": 9320.24224004602,
+   "corr": 0.5717347342428142,
+   "inlier_s": 3.018571000000022,
+   "rpm2_spread": 0.017987684968009867,
+   "c_used": 7.334822319346134e-09,
+   "c_source": "shared from other logs"
+  },
+  "airborne_method": "thrust",
+  "hover_s": 0.0,
+  "hover": {},
+  "thrust_check": {
+   "kt_from_accel_g_per_rpm2": 1.65033502185288e-06
+  },
+  "battery": {
+   "v_start": 16.26,
+   "v_end": 16.05,
+   "v_min": 15.1,
+   "cells": 4,
+   "v_min_per_cell": 3.775,
+   "i_max": 15.37,
+   "i_mean_air": 0.0,
+   "mah_used": 5.482167791666666
+  },
+  "cg": {},
+  "hold_manual": {},
+  "althold": [],
+  "baro": {
+   "update_hz": 14.830792788567454,
+   "noise_std_air_m": null,
+   "ground_spinup_min_m": -3.41,
+   "ground_spinup_shift_m": 0.25
+  },
+  "noise": {
+   "roll": {
+    "raw_rms_dps": 15.229335329740781,
+    "filt_rms_dps": 12.047829598715058,
+    "raw_peak_hz": 66.76023449920461,
+    "hf_reduction_db": 15.867937538852182
+   },
+   "pitch": {
+    "raw_rms_dps": 22.660876793158646,
+    "filt_rms_dps": 10.290658238281932,
+    "raw_peak_hz": 183.2025039745615,
+    "hf_reduction_db": 23.931520803894422
+   },
+   "yaw": {
+    "raw_rms_dps": 23.885389363877685,
+    "filt_rms_dps": 3.5792799904901575,
+    "raw_peak_hz": 175.4396860095377,
+    "hf_reduction_db": 23.227974709813154
+   },
+   "acc_vibration_rms_g": [
+    0.05525834611576724,
+    0.05017177376697893,
+    0.03127503391675271
+   ],
+   "motor_hz_mean": 133.993739972496,
+   "peaks": [
+    {
+     "hz": 66.76023449920461,
+     "kind": "other",
+     "raw_rms_dps": 4.944346640719505,
+     "filtered_rms_dps": 4.575659695162636,
+     "attenuation_db": 0.6731038722628051
+    },
+    {
+     "hz": 182.4262221780591,
+     "kind": "motor 2x",
+     "raw_rms_dps": 20.055467888650583,
+     "filtered_rms_dps": 0.4756179344989641,
+     "attenuation_db": 32.49949151740698
+    },
+    {
+     "hz": 211.9249304451495,
+     "kind": "motor 2x",
+     "raw_rms_dps": 5.679149208342,
+     "filtered_rms_dps": 0.5990385869640634,
+     "attenuation_db": 19.53656961528576
+    },
+    {
+     "hz": 367.9575715421277,
+     "kind": "blade pass (3x)",
+     "raw_rms_dps": 1.3969270008155825,
+     "filtered_rms_dps": 0.06637076073869469,
+     "attenuation_db": 26.46393832510334
+    },
+    {
+     "hz": 492.1626589825084,
+     "kind": "blade pass (3x)",
+     "raw_rms_dps": 0.4342120907951224,
+     "filtered_rms_dps": 0.05870352457094203,
+     "attenuation_db": 17.38075470442384
+    }
+   ]
+  },
+  "tracking": {},
+  "step_response": {},
+  "debug_mode": "FFT_FREQ",
+  "motor_saturation_pct": 0.0,
+  "motor_noise": {},
+  "checks": [
+   {
+    "check": "Frame loss",
+    "value": "0.48 % (7 corrupt)",
+    "ref": "< 0.1 %",
+    "status": "WARN"
+   },
+   {
+    "check": "ALTHOLD engaged",
+    "value": "no",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Airborne / steady hover",
+    "value": "0.0 s / 0.0 s",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Baro shift, motors on ground",
+    "value": "+0.25 m",
+    "ref": "|e| < 0.3 m",
+    "status": "OK"
+   },
+   {
+    "check": "Peak not tracking rpm",
+    "value": "67 Hz, 4.6 deg/s after filters",
+    "ref": "< 2 deg/s",
+    "status": "WARN"
+   },
+   {
+    "check": "Min cell voltage",
+    "value": "3.77 V",
+    "ref": "> 3.5 V",
+    "status": "OK"
+   },
+   {
+    "check": "debug_mode",
+    "value": "FFT_FREQ",
+    "ref": "AUTOPILOT_ALTITUDE for ALTHOLD tests",
+    "status": "INFO"
+   }
+  ]
+ },
+ "LOG00094": {
+  "file_index": 0,
+  "firmware": "Betaflight 2025.12.2 (norevision) STM32H743",
+  "board": "MICO MICOAIR743V2",
+  "settings": {
+   "ap_hover_throttle": 1550,
+   "ap_throttle_min": 1100,
+   "ap_throttle_max": 1700,
+   "ap_altitude_p": 15,
+   "ap_altitude_i": 15,
+   "ap_altitude_d": 15,
+   "ap_altitude_f": 15,
+   "alt_hold_deadband": 20,
+   "alt_hold_climb_rate": 50,
+   "altitude_source": 0,
+   "altitude_lpf": 300,
+   "altitude_d_lpf": 100,
+   "altitude_prefer_baro": 100,
+   "baro_hardware": 0,
+   "thr_hover": 50,
+   "debug_mode": 16,
+   "looptime": 312,
+   "motor_kv": 2300,
+   "motor_poles": 14,
+   "vbatref": 1625,
+   "currentSensor": "0,402",
+   "acc_lpf_hz": 2500,
+   "anti_gravity_gain": 80,
+   "throttle_boost": 5,
+   "tpa_rate": 65,
+   "tpa_breakpoint": 1350,
+   "motor_idle": 550,
+   "dshot_bidir": 1,
+   "simplified_master_multiplier": 90,
+   "dyn_notch_min_hz": 100,
+   "dyn_notch_max_hz": 600,
+   "dyn_notch_count": 1,
+   "rpm_filter_harmonics": 3,
+   "gyro_lpf1_static_hz": 300,
+   "dterm_lpf1_static_hz": 75,
+   "blackbox_high_resolution": 0,
+   "rollPID": "40,72,27",
+   "pitchPID": "42,75,30",
+   "yawPID": "40,72,0",
+   "levelPID": "50,75,75"
+  },
+  "decode": {
+   "main_frames": 7503,
+   "dropped_frames": 0,
+   "corrupt_frames": 0,
+   "loss_pct": 0.0,
+   "log_rate_hz": 1589.825119235785,
+   "duration_s": 4.722528
+  },
+  "modes_present": [
+   "ANGLE",
+   "ARM"
+  ],
+  "events": [
+   {
+    "name": "SYNC_BEEP",
+    "t": -0.180838
+   },
+   {
+    "name": "FLIGHT_MODE",
+    "t": 4.694202,
+    "modes": [
+     "ANGLE"
+    ]
+   },
+   {
+    "name": "DISARM",
+    "t": 4.722528,
+    "reason": "SWITCH"
+   },
+   {
+    "name": "LOG_END",
+    "t": 4.722528
+   }
+  ],
+  "airborne_s": 0.0,
+  "thrust_calibration": {
+   "ok": false,
+   "c": 1.1453428507675668e-07,
+   "hover_rpm": 2954.828269414927,
+   "corr": 0.2981117688653208,
+   "inlier_s": 4.5067850000031155,
+   "rpm2_spread": 0.023573448088218256,
+   "c_used": 7.334822319346134e-09,
+   "c_source": "shared from other logs"
+  },
+  "airborne_method": "thrust",
+  "hover_s": 0.0,
+  "hover": {},
+  "thrust_check": {
+   "kt_from_accel_g_per_rpm2": 1.65033502185288e-06
+  },
+  "battery": {
+   "v_start": 16.23,
+   "v_end": 16.26,
+   "v_min": 16.17,
+   "cells": 4,
+   "v_min_per_cell": 4.0425,
+   "i_max": 1.21,
+   "i_mean_air": 0.0,
+   "mah_used": 0.22052504166666656
+  },
+  "cg": {},
+  "hold_manual": {},
+  "althold": [],
+  "baro": {
+   "update_hz": 5.71727684833208,
+   "noise_std_air_m": null
+  },
+  "noise": {
+   "roll": {
+    "raw_rms_dps": 1.4538013665303164,
+    "filt_rms_dps": 0.6710885055928063,
+    "raw_peak_hz": 121.0999602542883,
+    "hf_reduction_db": 8.457027211915433
+   },
+   "pitch": {
+    "raw_rms_dps": 1.6885032498662218,
+    "filt_rms_dps": 0.6968738083066611,
+    "raw_peak_hz": 152.15123211436224,
+    "hf_reduction_db": 8.338829337334436
+   },
+   "yaw": {
+    "raw_rms_dps": 1.8708480560152707,
+    "filt_rms_dps": 0.8128688077476522,
+    "raw_peak_hz": 296.539646263706,
+    "hf_reduction_db": 8.132152774505231
+   },
+   "acc_vibration_rms_g": [
+    0.002582185339733679,
+    0.003832319426884025,
+    0.00526376695085401
+   ],
+   "motor_hz_mean": 48.95241903238705,
+   "peaks": [
+    {
+     "hz": 108.67945151025874,
+     "kind": "motor 2x",
+     "raw_rms_dps": 0.740906178290386,
+     "filtered_rms_dps": 0.24256655224024648,
+     "attenuation_db": 9.69864601947989
+    },
+    {
+     "hz": 121.87624205079015,
+     "kind": "other",
+     "raw_rms_dps": 0.6641475609819626,
+     "filtered_rms_dps": 0.18787706731125456,
+     "attenuation_db": 10.967816193704396
+    },
+    {
+     "hz": 152.15123211436224,
+     "kind": "blade pass (3x)",
+     "raw_rms_dps": 0.9399338621939964,
+     "filtered_rms_dps": 0.07821177914355923,
+     "attenuation_db": 21.596502612160798
+    },
+    {
+     "hz": 176.21596780591952,
+     "kind": "motor 4x",
+     "raw_rms_dps": 0.7467670265612567,
+     "filtered_rms_dps": 0.290106826449535,
+     "attenuation_db": 8.212543704736389
+    },
+    {
+     "hz": 249.9627384735951,
+     "kind": "other",
+     "raw_rms_dps": 0.8462435629048917,
+     "filtered_rms_dps": 0.2943877354844652,
+     "attenuation_db": 9.1715133062535
+    },
+    {
+     "hz": 296.539646263706,
+     "kind": "other",
+     "raw_rms_dps": 0.7801975332178435,
+     "filtered_rms_dps": 0.26024581868133984,
+     "attenuation_db": 9.536416246746764
+    }
+   ]
+  },
+  "tracking": {},
+  "step_response": {},
+  "debug_mode": "FFT_FREQ",
+  "motor_saturation_pct": 0.0,
+  "motor_noise": {},
+  "checks": [
+   {
+    "check": "Frame loss",
+    "value": "0.00 % (0 corrupt)",
+    "ref": "< 0.1 %",
+    "status": "OK"
+   },
+   {
+    "check": "ALTHOLD engaged",
+    "value": "no",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Airborne / steady hover",
+    "value": "0.0 s / 0.0 s",
+    "ref": "",
+    "status": "INFO"
+   },
+   {
+    "check": "Min cell voltage",
+    "value": "4.04 V",
+    "ref": "> 3.5 V",
+    "status": "OK"
+   },
+   {
+    "check": "debug_mode",
+    "value": "FFT_FREQ",
+    "ref": "AUTOPILOT_ALTITUDE for ALTHOLD tests",
+    "status": "INFO"
+   }
+  ]
+ }
+}

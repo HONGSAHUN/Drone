@@ -1,0 +1,49 @@
+{
+ "logs": [
+  "LOG00090.BFL",
+  "LOG00092.BFL"
+ ],
+ "used": 2,
+ "motor": {
+  "kv_eff": 2271.4758763959935,
+  "load_c": 3.034999912067362e-05,
+  "rpm_fit_rms": 333.90435314567975,
+  "rpm_range": [
+   2653.9299394193517,
+   18078.67236073375
+  ],
+  "tau_s": 0.039999999999999994,
+  "tau_fit_rms_rpm": 217.07232301454485
+ },
+ "thrust_accel_c": 7.334822319346134e-09,
+ "hover_rpm": 11676.29882402292,
+ "prop": {
+  "kt_g_per_rpm2": 1.65033502185288e-06
+ },
+ "validation": {
+  "log": "longest flight",
+  "accel_from_motor_cmd_r2": 0.8312123445367138,
+  "accel_err_rms_g": 0.042267446014520545
+ },
+ "hover_throttle": 0.387381108681611,
+ "ap_hover_throttle_suggested": 1418,
+ "baro": {
+  "rate_hz": 12.945998456725972,
+  "noise_m": 0.21357809147165463,
+  "takeoff_dip_m": -3.3314396086853124
+ },
+ "current_check": [
+  {
+   "model_hover_current_a": 9.94177138705849,
+   "logged_hover_current_a": 3.38
+  },
+  {
+   "model_hover_current_a": 10.039555905387468,
+   "logged_hover_current_a": 3.15
+  }
+ ],
+ "battery": {
+  "r_internal_ohm_upper_bound": 0.04856363098187054,
+  "note": "includes the small SoC drop during the flight, so it is an upper bound"
+ }
+}

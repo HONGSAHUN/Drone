@@ -1,0 +1,47 @@
+log,check,value,reference,status
+LOG00090,Frame loss,0.56 % (22 corrupt),< 0.1 %,WARN
+LOG00090,ALTHOLD engaged,no,,INFO
+LOG00090,Airborne / steady hover,26.9 s / 16.2 s,,INFO
+LOG00090,Hover throttle (tilt-comp.),38.7 %  (rc 1387),,INFO
+LOG00090,ap_hover_throttle,1550 set / 1418 est.,|diff| < 30 (mincheck 1050 assumed),WARN
+LOG00090,Baro error at take-off,-3.33 m,|e| < 0.5 m,WARN
+LOG00090,"Height std, manual hover",0.10 m,,INFO
+LOG00090,Peak not tracking rpm,"61 Hz, 13.0 deg/s after filters",< 2 deg/s,WARN
+LOG00090,Motor output noise (> 20 Hz),8.8 %,< 5 %,WARN
+LOG00090,Motor saturation,0.2 % of flight,< 1 %,OK
+LOG00090,CG offset from thrust split,"x +2.2 mm, y +0.7 mm",,INFO
+LOG00090,Hover efficiency from logged current,16.4 g/W,"3 to 6 g/W (5"" tri-blade)",WARN
+LOG00090,Min cell voltage,3.72 V,> 3.5 V,OK
+LOG00090,debug_mode,FFT_FREQ,AUTOPILOT_ALTITUDE for ALTHOLD tests,INFO
+LOG00091,Frame loss,0.00 % (0 corrupt),< 0.1 %,OK
+LOG00091,ALTHOLD engaged,no,,INFO
+LOG00091,Airborne / steady hover,0.0 s / 0.0 s,,INFO
+LOG00091,"Baro shift, motors on ground",+0.33 m,|e| < 0.3 m,WARN
+LOG00091,Peak not tracking rpm,"35 Hz, 3.3 deg/s after filters",< 2 deg/s,WARN
+LOG00091,Min cell voltage,3.83 V,> 3.5 V,OK
+LOG00091,debug_mode,FFT_FREQ,AUTOPILOT_ALTITUDE for ALTHOLD tests,INFO
+LOG00092,Frame loss,0.33 % (11 corrupt),< 0.1 %,WARN
+LOG00092,ALTHOLD engaged,no,,INFO
+LOG00092,Airborne / steady hover,19.2 s / 2.8 s,,INFO
+LOG00092,Hover throttle (tilt-comp.),39.0 %  (rc 1393),,INFO
+LOG00092,ap_hover_throttle,1550 set / 1421 est.,|diff| < 30 (mincheck 1050 assumed),WARN
+LOG00092,Baro error at take-off,-3.33 m,|e| < 0.5 m,WARN
+LOG00092,Peak not tracking rpm,"64 Hz, 3.6 deg/s after filters",< 2 deg/s,WARN
+LOG00092,Motor output noise (> 20 Hz),2.5 %,< 5 %,OK
+LOG00092,Motor saturation,0.0 % of flight,< 1 %,OK
+LOG00092,CG offset from thrust split,"x +0.4 mm, y +1.2 mm",,INFO
+LOG00092,Hover efficiency from logged current,17.5 g/W,"3 to 6 g/W (5"" tri-blade)",WARN
+LOG00092,Min cell voltage,3.93 V,> 3.5 V,OK
+LOG00092,debug_mode,FFT_FREQ,AUTOPILOT_ALTITUDE for ALTHOLD tests,INFO
+LOG00093,Frame loss,0.48 % (7 corrupt),< 0.1 %,WARN
+LOG00093,ALTHOLD engaged,no,,INFO
+LOG00093,Airborne / steady hover,0.0 s / 0.0 s,,INFO
+LOG00093,"Baro shift, motors on ground",+0.25 m,|e| < 0.3 m,OK
+LOG00093,Peak not tracking rpm,"67 Hz, 4.6 deg/s after filters",< 2 deg/s,WARN
+LOG00093,Min cell voltage,3.77 V,> 3.5 V,OK
+LOG00093,debug_mode,FFT_FREQ,AUTOPILOT_ALTITUDE for ALTHOLD tests,INFO
+LOG00094,Frame loss,0.00 % (0 corrupt),< 0.1 %,OK
+LOG00094,ALTHOLD engaged,no,,INFO
+LOG00094,Airborne / steady hover,0.0 s / 0.0 s,,INFO
+LOG00094,Min cell voltage,4.04 V,> 3.5 V,OK
+LOG00094,debug_mode,FFT_FREQ,AUTOPILOT_ALTITUDE for ALTHOLD tests,INFO

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bp5-althold"
+version = "0.1.0"
+description = "Betaflight blackbox decoder/ALTHOLD analysis (bblog) and payload-aware ALTHOLD simulator (altsim)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "matplotlib>=3.6", "tomli>=2; python_version<'3.11'"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["bblog", "altsim"]
